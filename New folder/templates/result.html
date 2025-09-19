@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            /* background-color: #f7f9fc; */
+            text-align: center;
+            padding: 50px;
+            background-image: url('https://img.freepik.com/free-vector/watercolor-medical-background_52683-162142.jpg?w=360');
+            background-size: cover;
+            background-position: center;
+        }
+        /* .container {
+            background: white;
+            display: inline-block;
+            padding: 20px 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        } */
+        h1 {
+            color: #007bff;
+        }
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+        a:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Prediction Result</h1>
+        <h2>Predicted Disease: {{ predicted_disease }}</h2>
+        <h3>Precautions:</h3>
+        <ul>
+            {% for precaution in precautions %}
+            <li>{{ precaution }}</li>
+            {% endfor %}
+        </ul>
+        <h3>Recommended Doctor:</h3>
+        <p>{{ doctor }}</p>
+
+        <a href="/index">Go Back</a>
+    </div>
+</body>
+</html>

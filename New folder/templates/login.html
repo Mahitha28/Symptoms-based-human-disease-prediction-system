@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patient  - Hospital</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f7f9fc;
+    }
+
+    .top-bar {
+      background-color: #8cc63f;
+      height: 30px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    .top-bar a {
+      margin-left: 10px;
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 10px 40px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .logo span {
+      font-size: 22px;
+      font-weight: bold;
+      color: #007bff;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    main {
+      text-align: center;
+      padding: 40px;
+    }
+
+    h2 {
+      font-size: 28px;
+    }
+
+    .breadcrumb {
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .login-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .login-form {
+      background-color: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .login-form label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      text-align: left;
+    }
+
+    .login-form input {
+      width: 250px;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .login-form button {
+      margin-top: 20px;
+      padding: 8px 20px;
+      background-color: #d9534f;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .admin-image img {
+      height: 150px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <a href="#">🌐</a>
+    <a href="#">📞</a>
+    <a href="#">📧</a>
+    <a href="#">📘</a>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="https://img.icons8.com/color/48/000000/hospital--v2.png" alt="Hospital Logo">
+      <span>Hospital</span>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Admin</a>
+      <a href="#">Patient</a>
+      <a href="#">Doctor</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <h2>Patient</h2>
+    <p class="breadcrumb">🏠 Home &nbsp; > &nbsp; Patient login</p>
+
+    <div class="login-container">
+      <form class="login-form">
+        <label for="username">User Name:</label>
+        <input type="text" id="username" placeholder="Enter username">
+        
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter password">
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <div class="Patient">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAbFBMVEX///9Ggq4/fqz5+/2KrclDgK0vd6g9fas5e6q3zd7d5+9ZjrZIhLDL2uaduM+zx9l6pMSfvNOTs83z9/rn7vNQirP0+Ptsmbzs8vdfk7lznr/B1OOCqMbi6vHX4+3T4eupwta1yNq90N/H1+RN0qgbAAALnElEQVR4nO1d2YKiOhCVYEgEbJFFBEFp/f9/vKjZxC1FA4G5nLcZpc2hQm2pKhaLGTNmzJgxY8aMGTNmzJgu7ONhc0N1Km3Ti+ka+9MmSByHkjuoQ7Pl+RiZXlZnOIapT7H1AIxIklex6aV1gWiVEYQb/BhLQvPT5PfrKm9K7wEIByfTS/wT3Py19NTd6hd708tsDbvC6DO/+15NDqZX2hLRkjTERalzBa0fzIcP/B/Ta22F0qOPkkqX1cWN47hcr8LceyBJggnuVNeTOxRjkm1OKgnbPQeqJEk+OZ3qJnL52MpeGYVy6SsUg4nZ/30mJIhJfnnzrZPypNLlpKS4KyRBtH0vHXtliS+S7YAL/DO2QjYoOX785j6gQtYTMhpHwh8wlLpfvittCk4n8yjucknw+6LtH75RyXKAxXWCX0Ew0zJzBZeiU/a9tG4QZZxhoudV71N2AZqIEDdcd1Bd1VEmsFtiGlyEJNC+ZOOwS8Ie19UZLixgwh7gqcoRc++m4J9y1YgqwEVr635b6KqvZXUHoTZ8iHWzCyb4vLeFdYYTI0hhTtiJST4Z/zat7sYNW0Db5t8v89956eMB82dQAQwVKgp/es2AaVLwSo932aPR24udw3bbGnjh/m5GcT5299tlttuDprN3d22Ks7HnwQ+URULgK3/u2zQZu/fNGep7bBwbct/eY2e4aa0wziyC+hYym8a2NcPDzHAkWNF/nSHTNC2i9RWahi69tLYWzG0bPcOY+TR6OSgF9hLdb83ogwvm03xJBD+DxZV4/OcXPKl0Bl4X3132CWRq7putVqbA6Ill6PD40xhnlkv0gLuNbVJ//PlE12dZDJgwSp6g62lZHSIKcBt7sb1v7gk8hrVdYzklDMm4lN79vjhQFWwCMdumoGg9ZPmrbBIHwQFPCes/iSU7cKSbHtfVHY5Mm2Kqm5DYsSzy+FMYd9g5F6Kuf/LDz3KmcpS/5n4N1quv2PDiN7Tre2ldIeSHuqTS+PaafxtN4ym8IuKHwFgjMXzgtUVo9KlSBQe+7zD98iza/HB0ApGhClsWO5H8kxHfL0XF0EQsBYedyqIov3onRvvgiQrb8R9YNFCmsiqPZqtXHO11LiqLLBJMwptRcVIKDzFKt83khL3KfVmfScBZjxGgzCwJTJ1seyrjyLbtXVweNymlSgk4hp42Do3daVX9NLHNsaUCE5KkeVEUQeph0vis2DYvr9ajker+EPg+RuQJL6r08R0vPnhxtZ9exkByHV7bYb60HLRC/VdpUpnOgLtLn3xf6x+Akq3JJzQOHI1+ij+CJNC8ZHfYeP3zs65qODTjr7pBU5VgjJ5AaBONLpPnz+urGn/4WyV1PzgnDwLEtTL0ivAZv5tH/FaechlJm59vtvVFeUIfbp+BOiJ7+6DyMbKyqrbmz997vvSs+Dro1TGMvbCjfVkFvtI0Vfu23ZP4hP1jyx3JfrQDn7WjXPcxstqdQ09px4DW5/wJZao+TNTf6OePXE9pk/ma+C83WBTyD/ksHpV9VmuBCpBcUQlq5VPtiitsnAymUS9KR5NFl5CTlChTognNo1CXbxhgOWd7XNSoKAEdv0SFoju0z3r3vFkBXEjWDhfZVIhJAMqsKKkNWMMh29rDHC2qTXcE6GtU8uYg0Onimp1LDbFNXWkGsQW0wrLby8IZSPjRPSOCBujfi0U3TC0FIMGzVE8YmDdkZRoDMNzL7NL3nrQG1r5yc4CJUV6I0n/GuJBdhdCql5M0hBjc+jNYqY3oZ6ptGVBx7xRLD/e/hmJ4ULYo8IHYy/ywBS4AVxj2u0v3wk4gqAQXhdyipEXufhgZ2vzs2sIeNDsUiu2tcxb14rfZ4UbSq1NTiQMzH+rkV4qv1mo8xCAMj9KaQRNDF3kphde3XzEEQ1voQvAZ2EmGvKgdwUEYbkW7NXSRsfQSMFhDMQzA8OSLRQLVmex6ri192wUOwFAsE0O1jKJGWxhChv4Z8oJKePzyq6QD2qeue2cYczWDoee0FyVXVrVfAGfYW6OCMIXQ6tZIhst/GgghGPZUrBGjlmKIhBukX//1En0z5AVO2APu0a2iRv/kUfbMUEx0wMDxMSd5wJLoqtHd8dXQyJ4ZhjwjCywmiJWYVzNJZq98hzrZkz7pl2HMRUiBaiYUBGmhecl93sRzcNYvQ57jRLrLZJDlatpjEmzmWJCm5eyVoS0EAfNmhOhrLaNrxWzmWDz5Fb0yXPGKZthTaMv8vfaQmoXtGGDIJz5B079nkTkGNFAYYciL0zCwx0c4M5BgxAhDbu2B7oyogrZ8gCtpgqEI7bX7Cm5whZpxKsivGWB44noG1MNki7pfWDDylSHtvnaILxWW5DyJqFfbUNzwnWH3B4jMBAObAgORtYIFzAYY8vQMLDvDh1qBewkNMPzl3T2Q8NVecoLQYMQAQ670tTpfOE6i1QIa1g/PMOJlzKDzMO6qYwzNqgzPUHjPBGANd6KJCZzgHp6hKyY8Ai6quAih08xMMDxwe4/0rxHDWVsk14ZnuOHiyPSvObGd3SbDPTxD7tFAGPK7YoGPUU0wFDkofcttyy4Sr4L+3vAMxem7vqbZy84LTFNgTdHwDMXJn749PDy8LADDeiXM7VKA1xY+VOJjAnoa7XejdvvTpTIK0k20KU2Hd44JYKdyhk/T7HpjWIqHCmsmS3ee1QC2Ku3fG56hjNUtR+9vy/SFpOhUug/j8AwXF6kZ9artZAGiUimtXdprgKGiOPQKClfihqjF4I5mesUEQ1nLppec3/DQsFgnSj24Zj2pCYb1tlPW+d0q8kJnFC6ipZQiCrRaMowwXJxl+w9GX3ebYHi12St5Qkp/dX7LDEMR793w80UtCobV9V9nucd9nZ8yxLDWHoqr+Xw++4BHhou1LMXQSbiaYriolG4znHxMgfI6S8S+JTos9HqcTDFcrNRGJ5J+UDirxps4diI80ckpf2VIemuaOan9otgK3yp/nkJGvFBWuAA6RZvmZHjrH1OHXHhvoyI2ykNWNUDer2JQhjXCh6ECJHnzfk27wBQRXz6slTi9+u6dmpTh4qpSHzqbSfY0rOSG3fonqJRYa80ZahRUGWa42AcPsR9GZHn8vmpx0tYFw1536eJWsfQ4YQDRYvUtG85laCXjl2GNMmiM+EDYW14+Ll2kwDXKhozL8Ipz1hykgGiyPLhv7bnQpRpFJyOQYY14S5+GYSDi5eHmpeKR9lBjceNgWHNc+k8cr3qHZtuyyXInamh1km5jYVgLJnj5EmNMSBpu1kooGIn6RK2ijPEwrDlmb15DjbDvZcX2vK5xDuUwNq21jYnhYnF4Lcfb7CM+sgUpKRCdvzkuhotonTvNOTLvoPn+zZExrOGGnh5HzUqH8TG8zh5JnTdvhlckSDXHs4+RYf3jtSB98oEkJoluydg4GS6u4UQVeIS+liWxltrHT6NlWGO3L9dhhm5DrCRQHSmGrv4R4pgZMrjnalnkaXZDXoQb2Fn+BBjeUMvzihje6DRShjjfXuKok1EAgmEz42GWoYMJderYooNRXJzhU7RsmOHtrmOngynAgmEz4zECht28l2JmODPsCTNDAL4yNPPSuUEZGhm8PzMEYGY4M+wJM0MAxskw+ucZujNDAL57bf88Q9/EO8sGZdjvzL03mBlC8D9myAvk/12GfPqpUYao1VBLFfZRVhc9fiAGVRl5oTVnaGVFE5n3Egl1XoOKYlT/oFDZiznnhhlaWBOWBnC65cb9wl+IaZ5hp8AIe0V1Xi0T5ZTZzEvJe2J4I3l954z6P0PMZB+S4TNazSCeFEPINJ8uGerpjhv+pomcPxukViiz9I1VeGEnfB284wges9EVoih2NXFc66DynqutMCb+auRvSARgt8oT61rAciOKb/S811Xl00V5roI0sa7ej5VkwfZzHfJEsduX7rGGW8aTeZX1jBkzZsyYMWPGjBkzZsyYMWPGjBn/HP4Dou+qzitcehEAAAAASUVORK5CYII=" alt="Admin Icon">
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
